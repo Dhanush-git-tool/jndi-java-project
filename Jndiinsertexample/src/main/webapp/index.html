@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Database crud</title>
+<style>
+</style>
+</head>
+<body>
+
+<fieldset>
+	<form action="insertdata" method="post">
+	<h1 style="color: blue;">The insert the following details</h1>
+		<table>
+			<tr><td>stud_name</td><td><input type="text" name="name" required/></td></tr>
+			<tr><td>stud_sec</td><td ><select name="section" required>
+											<option value="" disabled selected>select section</option>
+											<option value=""></option> 
+											<option value="I">I</option>
+											<option value="K">K</option>
+											<option value="J">J</option>
+									       <option value="L">L</option></select></td></tr>
+		<tr><td> stud_phno</td><td><input type="text" name=phoneno required></td></tr>
+		<tr><td>stud_group</td><td><select name="group" required>
+											<option value=""disabled selected>Select Group</option> 
+											<option value="computer science">computer science</option>
+											<option value="electrical">electrical</option>
+											<option value="mechanical">mechanical</option>
+											<option value="Aids">Aids</option>
+											<option value="civil">civil</option></select></td></tr>
+		<tr><td>join_date</td> <td><input type="date" name="date" required></td></tr>
+		<tr><td><input type="submit" value="insert" style="background-color: blue;"></td></tr>
+		</table>
+	</form>
+	</fieldset><br>
+	<fieldset>
+		<h1 style="color: green;">Update the students details</h1>
+		<form action="updatestudents" method="post">
+			<table>
+				<tr><td>student_id: </td><td></td><td><input type="number" name="stud_id" required placeholder="Student_id"></td></tr>
+				<tr><td>Update_Name: </td><td><input type="checkbox" name="updatename" ></td><td><input type="text" name="stud_name" placeholder="Student name"></td></tr>
+																																						
+				<tr><td>Update_section: </td><td><input type="checkbox" name="updatesec" placeholder="Student Section"></td><td><select name="stud_sec">
+																																						<option value=""disabled selected>select section</option>
+																																						<option value="I">I</option>
+																																						<option value="K">K</option>
+																																						<option value="J">I</option>
+																																						<option value="G">g</option>
+																																						<option value="L">L</option>
+																																						</select></td></tr>
+				<tr><td>Update_phoneno: </td><td><input type="checkbox" name="updatephoneno"></td><td><input type="text" name="stud_phno" placeholder="phone number"></td></tr>		
+				<tr><td>Update_group: </td><td><input type="checkbox" name="updategroup" placeholder="Department"></td><td ><select name="stud_group">
+																									<option value="" disabled selected>select group</option>
+																									<option value="Computer Science">Computer Science</option>
+																									<option value="Electrical">Electrical</option>
+																									<option value="Mechanical">Mechanical</option>
+																									<option value="civil">civil</option>
+																									<option value="Aids">Aids</option></select></td></tr>	
+				<tr><td>Update_date</td><td><input type="checkbox" name="updatedate"></td><td><input type="date" name="date"></td></tr>																					
+				<tr><td><input type="submit" value="update" style="background-color: green;"></td></tr>																			
+			</table>
+		</form>
+	</fieldset><br>
+	<fieldset>
+	
+		<h1 style="color:red ">Delete the data from the Database</h1>
+		<form action="deletedata" method="post">
+			<table>
+				<tr><td>Student_id: </td><td><input type="number" name="studentid" placeholder="Enter the student id" required></td><td><input type="submit" value="Delete" style="background-color: red;"></td></tr>
+				
+			</table>
+		</form>
+		
+	</fieldset>
+	
+</body>
+</html>
